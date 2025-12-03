@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Curso de Pastas - Zia Dina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="checkout-body">
+    <header class="checkout-header">
+        <div class="checkout-header-inner">
+            <div class="logo-checkout">Zia Dina</div>
+            <a href="index.html#emprende" class="volver-link">← Volver al curso</a>
+        </div>
+    </header>
+
+    <main class="checkout-wrapper">
+        <section class="checkout-card">
+            <h1>Resumen de tu compra</h1>
+
+            <div class="checkout-info">
+                <h2>Curso Online de Pastas Caseras Zia Dina</h2>
+                <p class="checkout-subtitle">
+                    Aprendé la técnica italiana auténtica y transformá tus pastas caseras en una oportunidad de negocio.
+                </p>
+                <ul class="checkout-lista">
+                    <li><strong>🍝Más de 20 videos paso a paso</strong> demostraciones prácticas de amasado, estirado, armado y técnicas fundamentales.</li>
+
+                    <li><strong>Masa base al estilo Zia Dina</strong>El método artesanal que asegura textura ideal y sabor tradicional.</li> 🧡 
+                    <li><strong>🍽️ 4 módulos prácticos por tipo de pasta</strong>• Raviolones
+• Sorrentinos
+• Agnelottis
+• Fettuccine </br>
+Cada módulo incluye armado, corte, tips de cocción y secretos de presentación.</li>
+
+
+<li><strong>❄️ Conservación, congelado y empaque</strong>
+Cómo mantener la calidad y preparar tus pastas listas para la venta o entrega.</li>
+
+<li><strong>📄 Recetario descargable</strong>
+Con las recetas del curso y notas para que puedas imprimir y consultar cuando quieras.</li>
+
+<li><strong>💼 Mini módulo de emprendimiento</strong>
+Cómo calcular costos, fijar precios, presentar tus productos y preparar tu producción. </li>
+
+<li><strong> 🔐 Acceso de por vida</strong>
+Ingresá cuando quieras, a tu ritmo, desde cualquier dispositivo.</li>
+
+<li><strong> 📜 Certificado digital de participación</strong>
+                </ul>
+
+                <p class="checkout-precio">
+                    Inversión: <span>$55.000</span>
+                </p>
+            </div>
+
+            <!-- FORMULARIO -->
+            <form id="checkoutForm" class="checkout-form">
+                <h3>Dejanos tus datos para la inscripción</h3>
+
+                <label for="nombre">Nombre y apellido</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <button type="submit" class="btn-principal">
+                    Enviar datos
+                </button>
+
+                <p class="form-aviso">
+                    Usamos estos datos para identificar tu pago y enviarte el acceso al curso.
+                </p>
+            </form>
+
+            <!-- MENSAJE QUE APARECE LUEGO DE ENVIAR -->
+            <div id="postSubmit" class="post-submit hidden">
+                <h3>¡Gracias! 💚</h3>
+                <p id="mensajePersonalizado"></p>
+                <p>
+                    Ahora completá el pago haciendo clic en el siguiente botón
+                    y, cuando termines, enviá el comprobante a:
+                </p>
+                <p class="mail-destino">ziadinapastas@gmail.com</p>
+                <p>
+                    Asunto sugerido del mail:
+                    <strong>“Comprobante Curso de Pastas”</strong>.
+                </p>
+
+                <a
+                    href="https://mpago.la/TU-LINK-REAL"
+                    target="_blank"
+                    class="btn-mercado-pago"
+                >
+                    Pagar con Mercado Pago
+                </a>
+
+                <p class="post-submit-note">
+                    Cuando recibamos tu comprobante, te enviaremos toda la info para acceder al curso
+                    al mail que nos dejaste. 🍝
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Zia Dina 2025 - All Rights Reserved.
+            Desarrollado por <span class="paula">Paula Meana</span> -
+            <span class="amatista">Amatista Estudio</span>
+        </p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('checkoutForm');
+            const postBox = document.getElementById('postSubmit');
+            const mensajePersonalizado = document.getElementById('mensajePersonalizado');
+
+            if (!form) return;
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const nombre = document.getElementById('nombre').value.trim();
+                const email = document.getElementById('email').value.trim();
+
+                if (nombre === '' || email === '') {
+                    alert('Por favor completá tu nombre y email.');
+                    return;
+                }
+
+                // Mensaje personalizado
+                mensajePersonalizado.textContent =
+                    `Registramos tus datos: ${nombre} (${email}).`;
+
+                // Mostramos el bloque de instrucciones y dejamos el form arriba
+                postBox.classList.remove('hidden');
+
+                // Opcional: deshabilitar el botón para que no manden mil veces
+                form.querySelector('button[type="submit"]').disabled = true;
+                form.querySelector('button[type="submit"]').textContent = 'Datos enviados';
+            });
+        });
+    </script>
+</body>
+</html>

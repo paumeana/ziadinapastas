@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Pastas Caseras - Zia Dina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación Sticky -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Zia Dina</div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#emprende" class="nav-link">Emprende con pastas</a></li>
+                <li><a href="#faq" class="nav-link">Preguntas Frecuentes</a></li>
+                <li><a href="#nosotros" class="nav-link">Quienes Somos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio con Slider -->
+    <section id="inicio" class="hero-section">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="banner.jpg" alt="Pastas caseras">
+            </div>
+            <div class="slide">
+                <img src="banner2.jpg" alt="Curso de pastas">
+            </div>
+            <button class="slider-btn prev">‹</button>
+            <button class="slider-btn next">›</button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Pastas Caseras Zia Dina</h1>
+            <p class="hero-subtitle">Descubrí el arte de crear pastas artesanales y convertilo en tu propio negocio rentable.</p>
+            <a href="#emprende" class="cta-button">Saber más!</a>
+        </div>
+    </section>
+
+    <!-- Sección Emprende con Pastas -->
+    <section id="emprende" class="emprende-section">
+        <div class="container">
+            <div class="emprende-grid">
+                <div class="emprende-image">
+                    <img src="portadacurso.png">
+                </div>
+                <div class="emprende-content">
+                    <div class="course-description">
+                        <h3>¿Qué incluye el curso?</h3>
+                        <ul>
+                    <li><strong>🍝Más de 20 videos paso a paso</strong> demostraciones prácticas de amasado, estirado, armado y técnicas fundamentales.</li>
+
+                    <li><strong>Masa base al estilo Zia Dina</strong>El método artesanal que asegura textura ideal y sabor tradicional.</li> 🧡 
+                    <li><strong>🍽️ 4 módulos prácticos por tipo de pasta</strong>• Raviolones
+• Sorrentinos
+• Agnelottis
+• Fettuccine </br>
+Cada módulo incluye armado, corte, tips de cocción y secretos de presentación.</li>
+
+
+<li><strong>❄️ Conservación, congelado y empaque</strong>
+Cómo mantener la calidad y preparar tus pastas listas para la venta o entrega.</li>
+
+<li><strong>📄 Recetario descargable</strong>
+Con las recetas del curso y notas para que puedas imprimir y consultar cuando quieras.</li>
+
+<li><strong>💼 Mini módulo de emprendimiento</strong>
+Cómo calcular costos, fijar precios, presentar tus productos y preparar tu producción. </li>
+
+<li><strong> 🔐 Acceso de por vida</strong>
+Ingresá cuando quieras, a tu ritmo, desde cualquier dispositivo.</li>
+
+<li><strong> 📜 Certificado digital de participación</strong>
+                </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="price-box">
+                    <p class="price">Inversión: <span>$55.000</span></p>
+                    <p class="payment-options">Pagá en hasta 3 cuotas sin interés</p>
+                </div>
+
+
+            <div class="cta-center">
+                <a href="checkout.html" class="cta-button">Quiero inscribirme ahora</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="fila-carrusel">
+  <div class="carrusel-wrapper">
+    <div class="carrusel-track">
+      <img src="img/foto1.png" alt="">
+      <img src="img/foto2.png" alt="">
+      <img src="img/foto3.png" alt="">
+      <img src="img/foto4.png" alt="">
+      <img src="img/foto5.png" alt="">
+      <img src="img/foto6.png" alt="">
+      <img src="img/foto1.png" alt="">
+      <img src="img/foto2.png" alt="">
+      <img src="img/foto3.png" alt="">
+      <img src="img/foto4.png" alt="">
+      <img src="img/foto5.png" alt="">
+      <img src="img/foto6.png" alt="">
+    </div>
+  </div>
+</section>
+
+
+    <!-- Modal para Módulos -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Sección Preguntas Frecuentes -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Cuáles son las formas de pago disponibles?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Aceptamos tarjetas de crédito y débito, transferencias bancarias y Mercado Pago. Podés pagar en hasta 3 cuotas sin interés con tarjeta de crédito.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Cuánto dura el curso?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>El curso tiene 4 modulos de contenido en video. Podés hacerlo a tu propio ritmo, ya que tenés acceso ilimitado de por vida. La mayoría de los estudiantes lo completan en 4-6 semanas.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Necesito experiencia previa?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>¡No! El curso está diseñado para principiantes. Comenzamos desde cero y te llevamos paso a paso hasta técnicas avanzadas. Solo necesitás ganas de aprender.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿El contenido queda grabado?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Sí, todas las clases están grabadas y disponibles 24/7. Podés verlas cuando quieras, pausar, retroceder y repetir las veces que necesites. El acceso es de por vida.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Recibo certificado al finalizar?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Sí, al completar todos los módulos recibirás un certificado digital de participación que podrás descargar e imprimir. También lo podés compartir en tus redes sociales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Quienes Somos -->
+    <section id="nosotros" class="nosotros-section">
+        <div class="container">
+            <h2>Quienes Somos</h2>
+            <div class="nosotros-grid">
+                <div class="nosotros-image">
+                    <img src="quienessomos.jpg" alt="Equipo Zia Dina">
+                </div>
+                <div class="nosotros-content">
+                    <p class="intro">Somos un equipo apasionado por mantener viva la tradición italiana de las pastas caseras y ayudar a emprendedores a crear sus propios negocios.</p>
+                    
+                    <div class="team-area">
+                        <h3>Área de Producción</h3>
+                        <p>Nuestro corazón está en la cocina. Heredamos las recetas secretas de la Tía Dina, quien llegó de Italia hace más de 60 años y nos enseñó el verdadero arte de hacer pastas artesanales. Cada técnica, cada medida, cada secreto que compartimos viene de generaciones de tradición italiana auténtica.</p>
+                    </div>
+
+                    <div class="team-area">
+                        <h3>Área de Comunicación y Marketing</h3>
+                        <p>Nos encargamos de llevar esta hermosa tradición al mundo digital. Creamos contenido, gestionamos nuestra comunidad de emprendedores, diseñamos los cursos y te acompañamos en cada paso de tu aprendizaje. Queremos que cada persona pueda acceder a estas recetas y técnicas ancestrales desde cualquier lugar.</p>
+                    </div>
+
+                    <p class="closing">Combinamos la calidez de la cocina italiana con el profesionalismo de la educación moderna. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contacto-section">
+        <div class="container">
+            <h2>Contacto</h2>
+            <p><strong>¿Tenés alguna duda o querés recibir asesoramiento personalizado sobre el curso?</strong>
+Completá el formulario y nos pondremos en contacto con vos lo antes posible para ayudarte en todo lo que necesites. 
+Estamos acá para acompañarte en tu camino de aprender y emprender con pastas caseras ✨🍝</p>
+            <div class="contacto-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar consulta</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Zia Dina 2025 - All Rights Reserved. Diseño y desarrollo web por <span class="paula">Paula Meana</span> - <span class="amatista">Amatista Estudio</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
